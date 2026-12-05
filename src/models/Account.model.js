@@ -21,6 +21,11 @@ const Account = sequelize.define('Account', {
     allowNull: false,
     unique: true
 },
+  role: {
+    type: DataTypes.ENUM('admin', 'staff'),
+    allowNull: false,
+    defaultValue: 'staff'
+  },
 });
 
 module.exports = Account;
