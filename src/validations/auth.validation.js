@@ -11,6 +11,6 @@ exports.register = [
       }
       return true;
     }),
-  body('email').isEmail().withMessage('Format email salah').normalizeEmail(),
+  body('email').isEmail().withMessage('Format email salah'),
   body('password').isLength({ min: 8 }).withMessage('Password minimal 8 karakter'),
 ];

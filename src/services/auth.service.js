@@ -16,7 +16,7 @@ class AuthService {
           ]
         },
         transaction: t,
-        lock: true 
+        lock: true
       });
 
       if (existingUser) {
@@ -55,7 +55,6 @@ class AuthService {
     const isMatch = await bcrypt.compare(password, user.password);
     if (!isMatch) throw new Error('Password salah');
 
-    // Buat Token JWT
     const token = jwt.sign(
       { id: user.id, username: user.username },
       process.env.JWT_SECRET,

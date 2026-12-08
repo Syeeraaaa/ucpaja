@@ -20,12 +20,7 @@ const Account = sequelize.define('Account', {
     type: DataTypes.STRING,
     allowNull: false,
     unique: true
-},
-  role: {
-    type: DataTypes.ENUM('admin', 'staff'),
-    allowNull: false,
-    defaultValue: 'staff'
-  },
+}
 });
 
 module.exports = Account;
